@@ -1,0 +1,5 @@
+# Optional: install full native Docling engine
+# docling>=2.159.0
+pypdf>=4.0.0
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0

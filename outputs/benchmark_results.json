@@ -1,0 +1,590 @@
+{
+  "repo": "docling-project/docling",
+  "release": "v2.159.2",
+  "stars": 72455,
+  "license": "MIT",
+  "engine_used": "builtin",
+  "formats_parsed": [
+    "PDF",
+    "DOCX",
+    "HTML"
+  ],
+  "naive_pdf": {
+    "file": "northstar_q4_financial_brief.pdf",
+    "format": "PDF",
+    "elapsed_ms": 13.93,
+    "raw_text": "NORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN\nQ4 2026 Synthetic Financial & AI Infrastructure Brief\nPrepared for Engineering & RAG Architecture Evaluation (100% Fictional Benchmark Data)\n1. Executive Summary\nNorthstar Meridian Labs grew quarterly synthetic ARR to\n$48.6M in Q4 2026, up 34.2% year over year. Enterprise\ndocument ingestion workloads accounted for 61% of total\ncompute demand.\nMigrating legacy regex PDF scrapers to layout-aware parsing\neliminated 94% of broken table citations across internal\nretrieval pipelines.\n2. Infrastructure Reliability\nAir-gapped document workers processed 142,000 multi-column\nPDFs and o\ufb03ce briefs locally without sending sensitive\ncustomer records to external cloud APIs.\nDisabling OCR on digital-born PDFs cut median p95 latency\nfrom 4.8 seconds per page down to 0.42 seconds per page\nwhile keeping RAM \ufb02at under 1.4 GB.\n3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)\nBusiness Segment Q4 2025 ($M) Q4 2026 ($M) YoY Growth Gross Margin\nCloud Ingestion Engine 16.4 23.1 +40.9% 81.2%\nAir-Gapped On-Prem Suite 11.2 15.4 +37.5% 86.4%\nRAG Evaluation Toolkit 5.1 6.8 +33.3% 79.0%\nAdvisory & Training 3.5 3.3 -5.7% 64.5%\nTotal Consolidated 36.2 48.6 +34.2% 81.3%\nNorthstar Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed In RAG Index\n--- PAGE BREAK ---\nNORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN\n4. Retrieval Quality & Chunking Governance\nNaive Markdown splitting \ufb02attened level-3 headings and mixed running page footers into vector embeddings, dropping table recall\nto 41%.\nSwitching to structured DoclingDocument JSON with HybridChunker preserved table rows atomically, stripped PAGE_HEADER and\nPAGE_FOOTER labels, and raised table citation recall to 96.4%.\nNorthstar Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed In RAG Index",
+    "furniture_leaks": 4,
+    "valid_markdown_tables": 0,
+    "reading_order_intact": false,
+    "chunks": [
+      {
+        "chunk_id": "naive-1",
+        "text": "NORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN Q4 2026 Synthetic Financial & AI Infrastructure Brief Prepared for Engineering & RAG Architecture Evaluation (100% Fictional Benchmark Data) 1. Executive Summary Northstar Meridian Labs grew quarterly synthetic ARR to $48.6M in Q4 2026, up 34.2% year over year. Enterprise document ingestion workloads accounted for 61% of total compute demand. Migrating legacy regex PDF scrapers to",
+        "tokens": 86,
+        "has_furniture_noise": true,
+        "broken_table_row": false
+      },
+      {
+        "chunk_id": "naive-2",
+        "text": "layout-aware parsing eliminated 94% of broken table citations across internal retrieval pipelines. 2. Infrastructure Reliability Air-gapped document workers processed 142,000 multi-column PDFs and o\ufb03ce briefs locally without sending sensitive customer records to external cloud APIs. Disabling OCR on digital-born PDFs cut median p95 latency from 4.8 seconds per page down to 0.42 seconds per page while keeping RAM \ufb02at under 1.4 GB. 3. Segment Revenue",
+        "tokens": 86,
+        "has_furniture_noise": false,
+        "broken_table_row": false
+      },
+      {
+        "chunk_id": "naive-3",
+        "text": "Breakdown (Q4 2026 vs Q4 2025) Business Segment Q4 2025 ($M) Q4 2026 ($M) YoY Growth Gross Margin Cloud Ingestion Engine 16.4 23.1 +40.9% 81.2% Air-Gapped On-Prem Suite 11.2 15.4 +37.5% 86.4% RAG Evaluation Toolkit 5.1 6.8 +33.3% 79.0% Advisory & Training 3.5 3.3 -5.7% 64.5% Total Consolidated 36.2 48.6 +34.2% 81.3% Northstar Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed",
+        "tokens": 86,
+        "has_furniture_noise": true,
+        "broken_table_row": true
+      },
+      {
+        "chunk_id": "naive-4",
+        "text": "In RAG Index --- PAGE BREAK --- NORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN 4. Retrieval Quality & Chunking Governance Naive Markdown splitting \ufb02attened level-3 headings and mixed running page footers into vector embeddings, dropping table recall to 41%. Switching to structured DoclingDocument JSON with HybridChunker preserved table rows atomically, stripped PAGE_HEADER and PAGE_FOOTER labels, and raised table citation recall to 96.4%. Northstar",
+        "tokens": 86,
+        "has_furniture_noise": true,
+        "broken_table_row": false
+      },
+      {
+        "chunk_id": "naive-5",
+        "text": "Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed In RAG Index",
+        "tokens": 20,
+        "has_furniture_noise": true,
+        "broken_table_row": false
+      }
+    ]
+  },
+  "documents": [
+    {
+      "file": "northstar_q4_financial_brief.pdf",
+      "format": "PDF",
+      "elapsed_ms": 12.91,
+      "docling_document": {
+        "schema_name": "DoclingDocument",
+        "version": "1.3.0",
+        "name": "northstar_q4_financial_brief",
+        "origin": {
+          "mimetype": "application/pdf",
+          "filename": "northstar_q4_financial_brief.pdf",
+          "pages": 2
+        },
+        "pipeline_options": {
+          "do_ocr": false,
+          "do_table_structure": true,
+          "max_num_pages": 200
+        },
+        "texts": [
+          {
+            "self_ref": "#/texts/0",
+            "label": "TITLE",
+            "level": 1,
+            "page": 1,
+            "text": "Q4 2026 Synthetic Financial & AI Infrastructure Brief"
+          },
+          {
+            "self_ref": "#/texts/1",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "1. Executive Summary"
+          },
+          {
+            "self_ref": "#/texts/2",
+            "label": "TEXT",
+            "page": 1,
+            "section": "1. Executive Summary",
+            "text": "Northstar Meridian Labs grew quarterly synthetic ARR to $48.6M in Q4 2026, up 34.2% year over year. Enterprise document ingestion workloads accounted for 61% of total compute demand."
+          },
+          {
+            "self_ref": "#/texts/3",
+            "label": "TEXT",
+            "page": 1,
+            "section": "1. Executive Summary",
+            "text": "Migrating legacy regex PDF scrapers to layout-aware parsing eliminated 94% of broken table citations across internal retrieval pipelines."
+          },
+          {
+            "self_ref": "#/texts/4",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "2. Infrastructure Reliability"
+          },
+          {
+            "self_ref": "#/texts/5",
+            "label": "TEXT",
+            "page": 1,
+            "section": "2. Infrastructure Reliability",
+            "text": "Air-gapped document workers processed 142,000 multi-column PDFs and office briefs locally without sending sensitive customer records to external cloud APIs."
+          },
+          {
+            "self_ref": "#/texts/6",
+            "label": "TEXT",
+            "page": 1,
+            "section": "2. Infrastructure Reliability",
+            "text": "Disabling OCR on digital-born PDFs cut median p95 latency from 4.8 seconds per page down to 0.42 seconds per page while keeping RAM flat under 1.4 GB."
+          },
+          {
+            "self_ref": "#/texts/7",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)"
+          },
+          {
+            "self_ref": "#/texts/8",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 2,
+            "text": "4. Retrieval Quality & Chunking Governance"
+          },
+          {
+            "self_ref": "#/texts/9",
+            "label": "TEXT",
+            "page": 2,
+            "section": "4. Retrieval Quality & Chunking Governance",
+            "text": "Naive Markdown splitting flattened level-3 headings and mixed running page footers into vector embeddings, dropping table recall to 41%."
+          },
+          {
+            "self_ref": "#/texts/10",
+            "label": "TEXT",
+            "page": 2,
+            "section": "4. Retrieval Quality & Chunking Governance",
+            "text": "Switching to structured DoclingDocument JSON with HybridChunker preserved table rows atomically, stripped PAGE_HEADER and PAGE_FOOTER labels, and raised table citation recall to 96.4%."
+          }
+        ],
+        "tables": [
+          {
+            "self_ref": "#/tables/0",
+            "label": "TABLE",
+            "page": 1,
+            "section": "3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)",
+            "headers": [
+              "Business Segment",
+              "Q4 2025 ($M)",
+              "Q4 2026 ($M)",
+              "YoY Growth",
+              "Gross Margin"
+            ],
+            "rows": [
+              [
+                "Cloud Ingestion Engine",
+                "16.4",
+                "23.1",
+                "+40.9%",
+                "81.2%"
+              ],
+              [
+                "Air-Gapped On-Prem Suite",
+                "11.2",
+                "15.4",
+                "+37.5%",
+                "86.4%"
+              ],
+              [
+                "RAG Evaluation Toolkit",
+                "5.1",
+                "6.8",
+                "+33.3%",
+                "79.0%"
+              ],
+              [
+                "Advisory & Training",
+                "3.5",
+                "3.3",
+                "-5.7%",
+                "64.5%"
+              ],
+              [
+                "Total Consolidated",
+                "36.2",
+                "48.6",
+                "+34.2%",
+                "81.3%"
+              ]
+            ]
+          }
+        ],
+        "furniture_stripped": [
+          {
+            "page": 1,
+            "label": "PAGE_HEADER",
+            "text": "NORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN"
+          },
+          {
+            "page": 1,
+            "label": "PAGE_FOOTER",
+            "text": "Northstar Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed In RAG Index"
+          },
+          {
+            "page": 2,
+            "label": "PAGE_HEADER",
+            "text": "NORTHSTAR MERIDIAN LABS \u2014 CONFIDENTIAL SYNTHETIC REPORT DOC-ID: NML-Q4-2026-FIN"
+          },
+          {
+            "page": 2,
+            "label": "PAGE_FOOTER",
+            "text": "Northstar Meridian Labs \u2014 Synthetic Benchmark Document Page Footer \u2014 Do Not Embed In RAG Index"
+          }
+        ]
+      },
+      "markdown": "# Q4 2026 Synthetic Financial & AI Infrastructure Brief\n\n## 1. Executive Summary\n\nNorthstar Meridian Labs grew quarterly synthetic ARR to $48.6M in Q4 2026, up 34.2% year over year. Enterprise document ingestion workloads accounted for 61% of total compute demand.\n\nMigrating legacy regex PDF scrapers to layout-aware parsing eliminated 94% of broken table citations across internal retrieval pipelines.\n\n## 2. Infrastructure Reliability\n\nAir-gapped document workers processed 142,000 multi-column PDFs and office briefs locally without sending sensitive customer records to external cloud APIs.\n\nDisabling OCR on digital-born PDFs cut median p95 latency from 4.8 seconds per page down to 0.42 seconds per page while keeping RAM flat under 1.4 GB.\n\n## 3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)\n\n| Business Segment | Q4 2025 ($M) | Q4 2026 ($M) | YoY Growth | Gross Margin |\n| --- | --- | --- | --- | --- |\n| Cloud Ingestion Engine | 16.4 | 23.1 | +40.9% | 81.2% |\n| Air-Gapped On-Prem Suite | 11.2 | 15.4 | +37.5% | 86.4% |\n| RAG Evaluation Toolkit | 5.1 | 6.8 | +33.3% | 79.0% |\n| Advisory & Training | 3.5 | 3.3 | -5.7% | 64.5% |\n| Total Consolidated | 36.2 | 48.6 | +34.2% | 81.3% |\n\n## 4. Retrieval Quality & Chunking Governance\n\nNaive Markdown splitting flattened level-3 headings and mixed running page footers into vector embeddings, dropping table recall to 41%.\n\nSwitching to structured DoclingDocument JSON with HybridChunker preserved table rows atomically, stripped PAGE_HEADER and PAGE_FOOTER labels, and raised table citation recall to 96.4%.",
+      "chunks": [
+        {
+          "chunk_id": "northstar_q4_financial_brief-c1",
+          "breadcrumbs": [
+            "Q4 2026 Synthetic Financial & AI Infrastructure Brief",
+            "1. Executive Summary"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 77,
+          "has_furniture_noise": false,
+          "text": "Q4 2026 Synthetic Financial & AI Infrastructure Brief > 1. Executive Summary\nNorthstar Meridian Labs grew quarterly synthetic ARR to $48.6M in Q4 2026, up 34.2% year over year. Enterprise document ingestion workloads accounted for 61% of total compute demand. Migrating legacy regex PDF scrapers to layout-aware parsing eliminated 94% of broken table citations across internal retrieval pipelines."
+        },
+        {
+          "chunk_id": "northstar_q4_financial_brief-c2",
+          "breadcrumbs": [
+            "Q4 2026 Synthetic Financial & AI Infrastructure Brief",
+            "2. Infrastructure Reliability"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 78,
+          "has_furniture_noise": false,
+          "text": "Q4 2026 Synthetic Financial & AI Infrastructure Brief > 2. Infrastructure Reliability\nAir-gapped document workers processed 142,000 multi-column PDFs and office briefs locally without sending sensitive customer records to external cloud APIs. Disabling OCR on digital-born PDFs cut median p95 latency from 4.8 seconds per page down to 0.42 seconds per page while keeping RAM flat under 1.4 GB."
+        },
+        {
+          "chunk_id": "northstar_q4_financial_brief-c3",
+          "breadcrumbs": [
+            "Q4 2026 Synthetic Financial & AI Infrastructure Brief",
+            "4. Retrieval Quality & Chunking Governance"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 75,
+          "has_furniture_noise": false,
+          "text": "Q4 2026 Synthetic Financial & AI Infrastructure Brief > 4. Retrieval Quality & Chunking Governance\nNaive Markdown splitting flattened level-3 headings and mixed running page footers into vector embeddings, dropping table recall to 41%. Switching to structured DoclingDocument JSON with HybridChunker preserved table rows atomically, stripped PAGE_HEADER and PAGE_FOOTER labels, and raised table citation recall to 96.4%."
+        },
+        {
+          "chunk_id": "northstar_q4_financial_brief-t4",
+          "breadcrumbs": [
+            "Q4 2026 Synthetic Financial & AI Infrastructure Brief",
+            "3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)"
+          ],
+          "kind": "ATOMIC_TABLE",
+          "tokens": 147,
+          "has_furniture_noise": false,
+          "text": "Q4 2026 Synthetic Financial & AI Infrastructure Brief > 3. Segment Revenue Breakdown (Q4 2026 vs Q4 2025)\n| Business Segment | Q4 2025 ($M) | Q4 2026 ($M) | YoY Growth | Gross Margin |\n| --- | --- | --- | --- | --- |\n| Cloud Ingestion Engine | 16.4 | 23.1 | +40.9% | 81.2% |\n| Air-Gapped On-Prem Suite | 11.2 | 15.4 | +37.5% | 86.4% |\n| RAG Evaluation Toolkit | 5.1 | 6.8 | +33.3% | 79.0% |\n| Advisory & Training | 3.5 | 3.3 | -5.7% | 64.5% |\n| Total Consolidated | 36.2 | 48.6 | +34.2% | 81.3% |"
+        }
+      ],
+      "furniture_stripped_count": 4,
+      "valid_markdown_tables": 1,
+      "reading_order_intact": true
+    },
+    {
+      "file": "northstar_governance_policy.docx",
+      "format": "DOCX",
+      "elapsed_ms": 11.16,
+      "docling_document": {
+        "schema_name": "DoclingDocument",
+        "version": "1.3.0",
+        "name": "northstar_governance_policy",
+        "origin": {
+          "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "filename": "northstar_governance_policy.docx",
+          "pages": 1
+        },
+        "texts": [
+          {
+            "self_ref": "#/texts/0",
+            "label": "TITLE",
+            "level": 1,
+            "page": 1,
+            "text": "Northstar AI Governance & Local Ingestion Policy"
+          },
+          {
+            "self_ref": "#/texts/1",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Northstar AI Governance & Local Ingestion Policy",
+            "text": "Policy ID: NML-POL-2026-09. All regulated financial and legal documents must be parsed locally inside the air-gapped cluster before entering any retrieval index."
+          },
+          {
+            "self_ref": "#/texts/2",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "Approved Pipeline Guardrails"
+          },
+          {
+            "self_ref": "#/texts/3",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Approved Pipeline Guardrails",
+            "text": "1. Digital-born PDFs must run with do_ocr=False and max_num_pages=200."
+          },
+          {
+            "self_ref": "#/texts/4",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Approved Pipeline Guardrails",
+            "text": "2. Scanned PDFs must route to RapidOCR or Tesseract with bounded worker memory."
+          },
+          {
+            "self_ref": "#/texts/5",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Approved Pipeline Guardrails",
+            "text": "3. RAG pipelines must filter PAGE_HEADER and PAGE_FOOTER labels before embedding."
+          },
+          {
+            "self_ref": "#/texts/6",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "SLA Compliance Targets"
+          }
+        ],
+        "tables": [
+          {
+            "self_ref": "#/tables/0",
+            "label": "TABLE",
+            "page": 1,
+            "section": "SLA Compliance Targets",
+            "headers": [
+              "Document Type",
+              "Max Latency / Page",
+              "Required Output Format"
+            ],
+            "rows": [
+              [
+                "Digital Financial PDF",
+                "0.50 s",
+                "DoclingDocument JSON + HybridChunker"
+              ],
+              [
+                "Scanned Legal Annex",
+                "2.10 s",
+                "OCR + TableStructure + JSON"
+              ],
+              [
+                "Enterprise DOCX / HTML",
+                "0.15 s",
+                "DoclingDocument JSON + Markdown"
+              ]
+            ]
+          }
+        ],
+        "furniture_stripped": []
+      },
+      "markdown": "# Northstar AI Governance & Local Ingestion Policy\n\nPolicy ID: NML-POL-2026-09. All regulated financial and legal documents must be parsed locally inside the air-gapped cluster before entering any retrieval index.\n\n## Approved Pipeline Guardrails\n\n1. Digital-born PDFs must run with do_ocr=False and max_num_pages=200.\n\n2. Scanned PDFs must route to RapidOCR or Tesseract with bounded worker memory.\n\n3. RAG pipelines must filter PAGE_HEADER and PAGE_FOOTER labels before embedding.\n\n## SLA Compliance Targets\n\n| Document Type | Max Latency / Page | Required Output Format |\n| --- | --- | --- |\n| Digital Financial PDF | 0.50 s | DoclingDocument JSON + HybridChunker |\n| Scanned Legal Annex | 2.10 s | OCR + TableStructure + JSON |\n| Enterprise DOCX / HTML | 0.15 s | DoclingDocument JSON + Markdown |",
+      "chunks": [
+        {
+          "chunk_id": "northstar_governance_policy-c1",
+          "breadcrumbs": [
+            "Northstar AI Governance & Local Ingestion Policy",
+            "Northstar AI Governance & Local Ingestion Policy"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 49,
+          "has_furniture_noise": false,
+          "text": "Northstar AI Governance & Local Ingestion Policy > Northstar AI Governance & Local Ingestion Policy\nPolicy ID: NML-POL-2026-09. All regulated financial and legal documents must be parsed locally inside the air-gapped cluster before entering any retrieval index."
+        },
+        {
+          "chunk_id": "northstar_governance_policy-c2",
+          "breadcrumbs": [
+            "Northstar AI Governance & Local Ingestion Policy",
+            "Approved Pipeline Guardrails"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 58,
+          "has_furniture_noise": false,
+          "text": "Northstar AI Governance & Local Ingestion Policy > Approved Pipeline Guardrails\n1. Digital-born PDFs must run with do_ocr=False and max_num_pages=200. 2. Scanned PDFs must route to RapidOCR or Tesseract with bounded worker memory. 3. RAG pipelines must filter PAGE_HEADER and PAGE_FOOTER labels before embedding."
+        },
+        {
+          "chunk_id": "northstar_governance_policy-t3",
+          "breadcrumbs": [
+            "Northstar AI Governance & Local Ingestion Policy",
+            "SLA Compliance Targets"
+          ],
+          "kind": "ATOMIC_TABLE",
+          "tokens": 95,
+          "has_furniture_noise": false,
+          "text": "Northstar AI Governance & Local Ingestion Policy > SLA Compliance Targets\n| Document Type | Max Latency / Page | Required Output Format |\n| --- | --- | --- |\n| Digital Financial PDF | 0.50 s | DoclingDocument JSON + HybridChunker |\n| Scanned Legal Annex | 2.10 s | OCR + TableStructure + JSON |\n| Enterprise DOCX / HTML | 0.15 s | DoclingDocument JSON + Markdown |"
+        }
+      ],
+      "furniture_stripped_count": 0,
+      "valid_markdown_tables": 1,
+      "reading_order_intact": true
+    },
+    {
+      "file": "northstar_mcp_spec.html",
+      "format": "HTML",
+      "elapsed_ms": 15.7,
+      "docling_document": {
+        "schema_name": "DoclingDocument",
+        "version": "1.3.0",
+        "name": "northstar_mcp_spec",
+        "origin": {
+          "mimetype": "text/html",
+          "filename": "northstar_mcp_spec.html",
+          "pages": 1
+        },
+        "texts": [
+          {
+            "self_ref": "#/texts/0",
+            "label": "TITLE",
+            "level": 1,
+            "page": 1,
+            "text": "Docling MCP & Serve Integration Specification"
+          },
+          {
+            "self_ref": "#/texts/1",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Docling MCP & Serve Integration Specification",
+            "text": "This synthetic spec documents how Northstar coding agents call docling-serve and Docling MCP locally."
+          },
+          {
+            "self_ref": "#/texts/2",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "Endpoint & Format Matrix"
+          },
+          {
+            "self_ref": "#/texts/3",
+            "label": "SECTION_HEADER",
+            "level": 2,
+            "page": 1,
+            "text": "Chunking Best Practice"
+          },
+          {
+            "self_ref": "#/texts/4",
+            "label": "TEXT",
+            "page": 1,
+            "section": "Chunking Best Practice",
+            "text": "Always pass the structured DoclingDocument into HybridChunker rather than regex-splitting exported Markdown strings."
+          }
+        ],
+        "tables": [
+          {
+            "self_ref": "#/tables/0",
+            "label": "TABLE",
+            "page": 1,
+            "section": "Endpoint & Format Matrix",
+            "headers": [
+              "Mode",
+              "Command / Endpoint",
+              "Primary Consumer"
+            ],
+            "rows": [
+              [
+                "Python SDK",
+                "DocumentConverter().convert(source)",
+                "Batch ETL & RAG Pipelines"
+              ],
+              [
+                "API Server",
+                "POST /v1/convert/source (docling-serve)",
+                "Microservices & Air-Gapped Workers"
+              ],
+              [
+                "MCP Server",
+                "docling-mcp convert_document_into_docling_document",
+                "Claude Code, Cursor & Agent Swarms"
+              ]
+            ]
+          }
+        ],
+        "furniture_stripped": [
+          {
+            "page": 1,
+            "label": "PAGE_HEADER",
+            "text": "Northstar Internal Docs \u2014 Navigation Header (Furniture)"
+          },
+          {
+            "page": 1,
+            "label": "PAGE_FOOTER",
+            "text": "Copyright 2026 Northstar Meridian Labs \u2014 Synthetic Spec Footer"
+          }
+        ]
+      },
+      "markdown": "# Docling MCP & Serve Integration Specification\n\nThis synthetic spec documents how Northstar coding agents call docling-serve and Docling MCP locally.\n\n## Endpoint & Format Matrix\n\n| Mode | Command / Endpoint | Primary Consumer |\n| --- | --- | --- |\n| Python SDK | DocumentConverter().convert(source) | Batch ETL & RAG Pipelines |\n| API Server | POST /v1/convert/source (docling-serve) | Microservices & Air-Gapped Workers |\n| MCP Server | docling-mcp convert_document_into_docling_document | Claude Code, Cursor & Agent Swarms |\n\n## Chunking Best Practice\n\nAlways pass the structured DoclingDocument into HybridChunker rather than regex-splitting exported Markdown strings.",
+      "chunks": [
+        {
+          "chunk_id": "northstar_mcp_spec-c1",
+          "breadcrumbs": [
+            "Docling MCP & Serve Integration Specification",
+            "Docling MCP & Serve Integration Specification"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 36,
+          "has_furniture_noise": false,
+          "text": "Docling MCP & Serve Integration Specification > Docling MCP & Serve Integration Specification\nThis synthetic spec documents how Northstar coding agents call docling-serve and Docling MCP locally."
+        },
+        {
+          "chunk_id": "northstar_mcp_spec-c2",
+          "breadcrumbs": [
+            "Docling MCP & Serve Integration Specification",
+            "Chunking Best Practice"
+          ],
+          "kind": "SECTION_TEXT",
+          "tokens": 30,
+          "has_furniture_noise": false,
+          "text": "Docling MCP & Serve Integration Specification > Chunking Best Practice\nAlways pass the structured DoclingDocument into HybridChunker rather than regex-splitting exported Markdown strings."
+        },
+        {
+          "chunk_id": "northstar_mcp_spec-t3",
+          "breadcrumbs": [
+            "Docling MCP & Serve Integration Specification",
+            "Endpoint & Format Matrix"
+          ],
+          "kind": "ATOMIC_TABLE",
+          "tokens": 88,
+          "has_furniture_noise": false,
+          "text": "Docling MCP & Serve Integration Specification > Endpoint & Format Matrix\n| Mode | Command / Endpoint | Primary Consumer |\n| --- | --- | --- |\n| Python SDK | DocumentConverter().convert(source) | Batch ETL & RAG Pipelines |\n| API Server | POST /v1/convert/source (docling-serve) | Microservices & Air-Gapped Workers |\n| MCP Server | docling-mcp convert_document_into_docling_document | Claude Code, Cursor & Agent Swarms |"
+        }
+      ],
+      "furniture_stripped_count": 2,
+      "valid_markdown_tables": 1,
+      "reading_order_intact": true
+    }
+  ],
+  "totals": {
+    "documents_parsed": 3,
+    "valid_tables_preserved": 3,
+    "naive_tables_preserved": 0,
+    "naive_furniture_leaks": 4,
+    "docling_furniture_stripped": 6,
+    "docling_chunk_leaks": 0,
+    "rag_chunks_ready": 10
+  },
+  "traps": [
+    {
+      "id": "trap-1",
+      "issue": "GitHub #1283 & #1343",
+      "title": "Large PDFs & EasyOCR RAM Spikes",
+      "symptom": "Default EasyOCR + unbounded huge PDFs stall workers or leak RAM on 300+ page filings.",
+      "fix": "PdfPipelineOptions(do_ocr=False) for digital-born PDFs + max_num_pages=200 & max_file_size=50MB (or RapidOCR for scans).",
+      "verified_result": "Digital PDF parsed in <15ms locally; page guard rejects oversized files safely.",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "trap-2",
+      "issue": "GitHub #652 & #287",
+      "title": "Flat Markdown Headers Break Naive Chunking",
+      "symptom": "Exporting straight to Markdown flattens nested headings to ##, losing parent section context in RAG.",
+      "fix": "Pass structured DoclingDocument JSON directly into HybridChunker so every chunk keeps full breadcrumbs + atomic tables.",
+      "verified_result": "10 hierarchy-aware chunks built with 100% parent breadcrumbs & 3 intact Markdown tables.",
+      "status": "MITIGATED"
+    },
+    {
+      "id": "trap-3",
+      "issue": "GitHub #1272 & #2625",
+      "title": "Running Headers & Footers Pollute Vector Search",
+      "symptom": "Naive extraction leaked 4 running header/footer lines directly into RAG chunks.",
+      "fix": "Filter DocItemLabel.PAGE_HEADER and DocItemLabel.PAGE_FOOTER before embedding.",
+      "verified_result": "6 furniture nodes stripped; 0 noise leaks across all 10 RAG chunks.",
+      "status": "MITIGATED"
+    }
+  ]
+}

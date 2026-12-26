@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Northstar Docling MCP Integration Spec</title></head>
+<body>
+  <header>Northstar Internal Docs — Navigation Header (Furniture)</header>
+  <main>
+    <h1>Docling MCP &amp; Serve Integration Specification</h1>
+    <p>This synthetic spec documents how Northstar coding agents call docling-serve and Docling MCP locally.</p>
+    <h2>Endpoint &amp; Format Matrix</h2>
+    <table>
+      <thead><tr><th>Mode</th><th>Command / Endpoint</th><th>Primary Consumer</th></tr></thead>
+      <tbody>
+        <tr><td>Python SDK</td><td>DocumentConverter().convert(source)</td><td>Batch ETL &amp; RAG Pipelines</td></tr>
+        <tr><td>API Server</td><td>POST /v1/convert/source (docling-serve)</td><td>Microservices &amp; Air-Gapped Workers</td></tr>
+        <tr><td>MCP Server</td><td>docling-mcp convert_document_into_docling_document</td><td>Claude Code, Cursor &amp; Agent Swarms</td></tr>
+      </tbody>
+    </table>
+    <h2>Chunking Best Practice</h2>
+    <p>Always pass the structured DoclingDocument into HybridChunker rather than regex-splitting exported Markdown strings.</p>
+  </main>
+  <footer>Copyright 2026 Northstar Meridian Labs — Synthetic Spec Footer</footer>
+</body>
+</html>

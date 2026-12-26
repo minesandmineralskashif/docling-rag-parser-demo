@@ -1,0 +1,47 @@
+{
+  "passed": 8,
+  "total": 8,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "1. Multi-format ingestion (PDF, DOCX, HTML)",
+      "pass": true,
+      "detail": "3/3 real synthetic docs parsed"
+    },
+    {
+      "check": "2. Unified DoclingDocument v2 schema",
+      "pass": true,
+      "detail": "All 3 docs emit DoclingDocument JSON"
+    },
+    {
+      "check": "3. Naive PDF fails table structure",
+      "pass": true,
+      "detail": "Naive valid tables = 0"
+    },
+    {
+      "check": "4. Docling preserves all 3 tables cleanly",
+      "pass": true,
+      "detail": "Structured valid Markdown/JSON tables = 3"
+    },
+    {
+      "check": "5. Naive PDF leaks header/footer furniture",
+      "pass": true,
+      "detail": "Naive leaked 4 running header/footer lines"
+    },
+    {
+      "check": "6. Docling strips 100% of furniture before RAG",
+      "pass": true,
+      "detail": "Stripped 6 furniture nodes, 0 leaks in 10 RAG chunks"
+    },
+    {
+      "check": "7. HybridChunker preserves section breadcrumbs",
+      "pass": true,
+      "detail": "10 chunks carry [Document, Section] breadcrumbs"
+    },
+    {
+      "check": "8. Trap #1 page-limit guard blocks oversized PDFs",
+      "pass": true,
+      "detail": "max_num_pages guard cleanly rejected 2-page PDF when cap=1"
+    }
+  ]
+}
